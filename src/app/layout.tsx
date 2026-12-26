@@ -16,15 +16,25 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Scroll Frame Sequence',
-  description: 'High-resolution smooth scroll-driven frame sequence animation.',
+  metadataBase: new URL('https://www.tashfinabrarrafi.com'),
+  title: {
+    default: 'Tashfin Abrar Rafi | Portfolio',
+    template: '%s | Tashfin Abrar Rafi',
+  },
+  description: 'Explore the official portfolio of Tashfin Abrar Rafi.',
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
-    title: 'Scroll Frame Sequence',
-    description: 'High-resolution smooth scroll-driven frame sequence animation.',
+    title: 'Tashfin Abrar Rafi | Portfolio',
+    description: 'Explore the official portfolio of Tashfin Abrar Rafi.',
     type: 'website',
+    url: 'https://www.tashfinabrarrafi.com/',
   },
   twitter: {
     card: 'summary_large_image',
+    title: 'Tashfin Abrar Rafi | Portfolio',
+    description: 'Explore the official portfolio of Tashfin Abrar Rafi.',
   },
 };
 
